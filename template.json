@@ -12,6 +12,7 @@
     "playbook": "",
     "acquaintances": [],
     "acquaintances_label": "BITD.Acquaintances",
+    "resource_label": "",
     "stress": {
       "value": [0],
       "max": 9,

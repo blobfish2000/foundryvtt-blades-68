@@ -191,14 +191,16 @@
                 <label for="character-{{_id}}-armor-uses-armor">{{localize "BITD.Armor"}}</label>
                 <input id="character-{{_id}}-armor-uses-armor" type="checkbox" name="system.armor-uses.armor" {{checked system.armor-uses.armor}}>
               </div>
+              {{#if system.resource_label}}
               <div>
-                <label for="character-{{_id}}-armor-uses-heavy">{{localize "BITD.Heavy"}}</label>
+                <label for="character-{{_id}}-armor-uses-heavy">{{localize system.resource_label}}</label>
                 <input id="character-{{_id}}-armor-uses-heavy" type="checkbox" name="system.armor-uses.heavy" {{checked system.armor-uses.heavy}}>
               </div>
               <div>
-                <label for="character-{{_id}}-armor-uses-special">{{localize "BITD.Special"}}</label>
+                <label for="character-{{_id}}-armor-uses-special">{{localize system.resource_label}}</label>
                 <input id="character-{{_id}}-armor-uses-special" type="checkbox" name="system.armor-uses.special" {{checked system.armor-uses.special}}>
               </div>
+              {{/if}}
             </td>
           </tr>
           <tr>
